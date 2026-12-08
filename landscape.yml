@@ -1667,6 +1667,15 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/global-legal-entity-identifier-foundation-gleif-
           - item:
+            name: GRADIANT (member)
+            homepage_url: https://gradiant.org/
+            logo: gradiant_member.svg
+            description: Gradiant, Centro Tecnológico de Telecomunicaciones de Galicia. Innovación en TIC para mejorar la competitividad de las empresas de cara al mercado.
+            crunchbase: https://www.crunchbase.com/organization/gradiant
+            twitter: https://twitter.com/Gradiant
+            extra:
+              linkedin_url: https://www.linkedin.com/company/gradiant
+          - item:
             name: GrUSP - ASSOCIAZIONE GRUPPO UTENTI E SVILUPPATORI PHP ITALIANI (member)
             homepage_url: https://grusp.org/
             logo: grusp_associazione_gruppo_utenti_e_sviluppatori_php_italiani_member.svg
