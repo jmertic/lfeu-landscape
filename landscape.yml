@@ -2825,7 +2825,7 @@ landscape:
               annotations:
                 project_org: https://github.com/powsybl
             additional_repos:
-              - repo_url: https://github.com/powsybl/powsybl-open-loadflow
+              - repo_url: https://github.com/powsybl/powsybl-network-analysis
               - repo_url: https://github.com/powsybl/powsybl-diagram
               - repo_url: https://github.com/powsybl/pypowsybl
               - repo_url: https://github.com/powsybl/powsybl-open-rao
