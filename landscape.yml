@@ -2572,18 +2572,16 @@ landscape:
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/multi-format-vc-for-ios/multi-format-vc-for-ios_Charter.pdf?v=1778005611931
           - item:
             name: Multipaz
-            homepage_url: https://github.com/openwallet-foundation/multipaz
+            homepage_url: https://multipaz.org/
             logo: multipaz.svg
             description: The mission of the Project is to develop libraries and reference applications for working with real-world identity.
             second_path:
               - Project Group / LF Decentralized Trust
               - Technology Sector / Cross-Technology
-            repo_url: https://github.com/openwallet-foundation/multipaz
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2025-03-07'
-              dev_stats_url: https://insights.linuxfoundation.org/project/mdoc
               lfx_slug: mdoc
               other_links:
                 - name: Calendar
