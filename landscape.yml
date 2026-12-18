@@ -307,7 +307,7 @@ landscape:
             name: B1 Systems GmbH (member)
             homepage_url: https://b1-systems.de/
             logo: b1_systems_gmbh_member.svg
-            description: Osterfeldstra��_��_e 7, 85088 Vohburg an der Donau, Germany
+            description: B1 Systems supports companies and authorities in setting up their IT securely, sustainably, and independently – from conception through implementation to reliable operation. Since 2004, we have been supporting our clients with open-source expertise, consulting, training, and long-term support on the path to greater digital sovereignty.
             crunchbase: https://www.crunchbase.com/organization/b1-systems-gmbh
             twitter: https://twitter.com/b1systems
             extra:
@@ -2578,10 +2578,12 @@ landscape:
             second_path:
               - Project Group / LF Decentralized Trust
               - Technology Sector / Cross-Technology
+            repo_url: https://github.com/Multipaz/governance
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2025-03-07'
+              dev_stats_url: https://insights.linuxfoundation.org/project/mdoc
               lfx_slug: mdoc
               other_links:
                 - name: Calendar
@@ -2590,6 +2592,9 @@ landscape:
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001MtdL1QAJ
                 - name: Charter
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/mdoc/mdoc_Charter.pdf?v=1797371360442
+              annotations:
+                project_org: https://github.com/Multipaz
+            additional_repos: []
           - item:
             name: NeoNephos Foundation
             homepage_url: https://neonephos.org/
@@ -2959,6 +2964,29 @@ landscape:
                 - name: Charter
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/sd-jwt-rust/sd-jwt-rust_Charter.pdf?v=1779832384437
           - item:
+            name: SEAPATH
+            homepage_url: https://www.lfenergy.org/projects/seapath/
+            logo: seapath.svg
+            description: The mission of the Project is to develop a “reference design” and “industrial grade” open source real-time platform that can run virtualized automation and protection applications.
+            second_path:
+              - Project Group / LF Energy (LFE)
+              - Technology Sector / Cloud, Containers & Virtualization
+              - Technology Sector / System Engineering
+            repo_url: https://github.com/seapath/ansible
+            license: Apache-2.0
+            crunchbase: https://www.crunchbase.com/organization/linux-foundation
+            extra:
+              accepted: '2026-06-11'
+              dev_stats_url: https://insights.linuxfoundation.org/project/seapath1
+              lfx_slug: seapath1
+              other_links:
+                - name: Calendar
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/seapath1
+                - name: iCal
+                  url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfhXkEEoydG1naLXYT
+                - name: Charter
+                  url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/seapath1/seapath1_Charter.pdf?v=1797557405213
+          - item:
             name: Servo Project
             homepage_url: https://servo.org/
             logo: servo_project.svg
@@ -3257,6 +3285,9 @@ landscape:
         items: []
       - subcategory:
         name: Networking & Edge
+        items: []
+      - subcategory:
+        name: System Engineering
         items: []
   - category:
     name: Industry
