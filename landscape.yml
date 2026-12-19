@@ -2977,11 +2977,11 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/linux-foundation
             extra:
               accepted: '2026-06-11'
-              dev_stats_url: https://insights.linuxfoundation.org/project/seapath1
-              lfx_slug: seapath1
+              dev_stats_url: https://insights.linuxfoundation.org/project/seapath
+              lfx_slug: seapath
               other_links:
                 - name: Calendar
-                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/seapath1
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/seapath
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfhXkEEoydG1naLXYT
                 - name: Charter
