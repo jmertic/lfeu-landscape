@@ -1883,6 +1883,7 @@ landscape:
             name: The Mee Foundation (member)
             homepage_url: https://mee.foundation/
             logo: the_mee_foundation_member.svg
+            description: 'Ecosystem Overview #  Personal Data Stores/Services - a review of personal data stores/services'
           - item:
             name: The Mifos Initiative (member)
             homepage_url: https://mifos.org/
