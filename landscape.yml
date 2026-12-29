@@ -452,9 +452,9 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/cuegee
           - item:
-            name: DaoCloud Network Technology Co., Ltd. (member)
+            name: DaoCloud Technology Co., Ltd. (member)
             homepage_url: https://daocloud.io/
-            logo: daocloud_network_technology_co_ltd_member.svg
+            logo: daocloud_technology_co_ltd_member.svg
             description: 2016-12-25 19:35:45 (PST) DaoCloud is a company that has worked on cloud native in China for a couple of years. We think our goal and cncf's match very well. We are seeking an opportunity of applying a membership, so we should work more tightly on cloud native.2016-12-25 21:30:20 (PST) DaoCloud was founded in China at Dec. 2014 by ex-EMCers who have lots of experience in cloud computing technologies, like cloud foundry, docker and kubernetes. DaoCloud has provided container-as-a-service for lots of Worldwide enterprises. As an early docker and kubernetes evangelist in China, DaoCloud has done a lot of opensource work across many cities of the country.
             crunchbase: https://www.crunchbase.com/organization/daocloud
             twitter: https://twitter.com/DaoCloudIO
