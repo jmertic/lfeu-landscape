@@ -202,10 +202,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/aiven
           - item:
-            name: Akeana (member)
-            homepage_url: https://akeana.io/
-            logo: akeana_member.svg
-          - item:
             name: Alibaba Cloud (Singapore) Private LTD (member)
             homepage_url: https://alibaba-inc.com/
             logo: alibaba_cloud_singapore_private_ltd_member.svg
@@ -404,6 +400,12 @@ landscape:
             description: Cloudpunks provides Public Cloud, Container Orchestration, and Kubernetes solutions with services like Cloud Roadmap, Architecture, and CI/CD Pipelines for seamless digital transformation.
             crunchbase: https://www.crunchbase.com/organization/cloudpunks
           - item:
+            name: Cloutomate (member)
+            homepage_url: https://cloutomate.de/
+            logo: cloutomate_member.svg
+            description: Cloutomate provides tailored IT consulting and software development services to optimize resource efficiency and elevate IT infrastructure.
+            crunchbase: https://www.crunchbase.com/organization/cloutomate
+          - item:
             name: CLYSO GmbH (member)
             homepage_url: https://clyso.com/
             logo: clyso_gmbh_member.svg
@@ -561,15 +563,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/equinix
           - item:
-            name: esatus AG (member)
-            homepage_url: https://esatus.com/
-            logo: esatus_ag_member.svg
-            description: esatus AG is a consultancy with strong information security and software development competencies. We offer leading-edge Self-Sovereign Identity (SSI) solutions for enterprises including a free wallet app for end users.
-            crunchbase: https://www.crunchbase.com/organization/esatus
-            twitter: https://twitter.com/esatusAG
-            extra:
-              linkedin_url: https://www.linkedin.com/company/esatus-ag
-          - item:
             name: FossID (member)
             homepage_url: https://fossid.com/
             logo: fossid_member.svg
@@ -704,12 +697,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/hashgraph
           - item:
-            name: Hopae Inc. (member)
-            homepage_url: https://hopae.com/
-            logo: hopae_inc_member.svg
-            extra:
-              linkedin_url: https://www.linkedin.com/company/hopae
-          - item:
             name: Igalia, S.L. (member)
             homepage_url: https://igalia.com/
             logo: igalia_s_l_member.svg
@@ -788,15 +775,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/kubermatic
           - item:
-            name: LINBIT (member)
-            homepage_url: https://linbit.com/
-            logo: linbit_member.svg
-            description: LINBIT brings technology and support for high availability, disaster recovery and kubernetes persistent storage solutions for the Enterprise
-            crunchbase: https://www.crunchbase.com/organization/linbit
-            twitter: https://twitter.com/linbit
-            extra:
-              linkedin_url: https://www.linkedin.com/company/linbit
-          - item:
             name: Linutronix GmbH (member)
             homepage_url: https://linutronix.de/
             logo: linutronix_gmbh_member.svg
@@ -805,15 +783,6 @@ landscape:
             twitter: https://twitter.com/linutronix_LX
             extra:
               linkedin_url: https://www.linkedin.com/company/linutronix
-          - item:
-            name: Liquid Reply (member)
-            homepage_url: https://liquidreply.com/
-            logo: liquid_reply_member.svg
-            description: Reply is a company specialized in designing and implementing innovative solutions in the Digital Services, Technology and Consulting fields.
-            crunchbase: https://www.crunchbase.com/organization/liquid-reply
-            twitter: https://twitter.com/Reply_UK
-            extra:
-              linkedin_url: https://www.linkedin.com/company/reply
           - item:
             name: Lloyds Banking Group (member)
             homepage_url: https://lloydsbankinggroup.com/
@@ -917,19 +886,6 @@ landscape:
             twitter: https://twitter.com/nokia
             extra:
               linkedin_url: https://www.linkedin.com/company/nokianet
-          - item:
-            name: NuNet (member)
-            homepage_url: https://nunet.io/
-            logo: nunet_member.svg
-            description: |-
-              NuNet is revolutionizing computing with a decentralized framework that connects global compute devices, decentralizing AI and ML on a hardware level.
-
-              --- Merged Data:
-
-              NuNet is revolutionizing computing with a decentralized framework that connects global compute devices, decentralizing AI and ML on a hardware level.
-            crunchbase: https://www.crunchbase.com/organization/nunet-dedc
-            extra:
-              linkedin_url: https://www.linkedin.com/company/nunet-global
           - item:
             name: NVIDIA Corporation (member)
             homepage_url: https://nvidia.com/
@@ -1147,13 +1103,6 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/seacom-s-r-l
             extra:
               linkedin_url: https://www.linkedin.com/company/seacom
-          - item:
-            name: SerNet GmbH (member)
-            homepage_url: https://sernet.de/
-            logo: sernet_gmbh_member.svg
-            description: SerNet was founded in 1997 as a service provider for IT security and today, with offices in Göttingen, Berlin and San Francisco, supports customers worldwide around the clock with services and a selected product portfolio for the secure operation of information technology and with focus on open-source technologies like SAMBA and verinice.
-            extra:
-              linkedin_url: https://www.linkedin.com/company/sernet-gmbh
           - item:
             name: Several Clouds Ltd (member)
             homepage_url: https://severalclouds.com/
